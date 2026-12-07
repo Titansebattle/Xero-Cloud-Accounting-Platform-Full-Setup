@@ -1,0 +1,21 @@
+{
+  "repo": "xero-cloud-accounting-platform-full-setup",
+  "product": "Xero Cloud Accounting Platform Full",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "xero-cloud-accounting-platform",
+    "xero-cloud-accounting-platform-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Xero Cloud Accounting Platform Full Setup"
+}
